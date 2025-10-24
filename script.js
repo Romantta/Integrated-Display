@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', function() {
     console.log('网页作品集页面已加载完成');
 });
 
-// 添加视差滚动效果（可选）
+// 添加视差滚动效果
 window.addEventListener('scroll', function() {
     const scrolled = window.pageYOffset;
     const parallaxElements = document.querySelectorAll('.project-card');
